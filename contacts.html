@@ -1,0 +1,92 @@
+<!-- contacts.html -->
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Контакты и карта городов — Карельский маршрут</title>
+  <meta name="description" content="Как обратиться в «Карельский маршрут» по поводу поездки. Санкт-Петербург, Сортавала и Петрозаводск на карте; переход к форме обратного звонка.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">К основному содержанию</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Карельский маршрут</a>
+      <nav aria-label="Основная навигация">
+        <ul class="nav-list">
+          <li><a href="index.html">Главная</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="about.html">О фирме</a></li>
+          <li><a href="how-to-get.html">Как добраться</a></li>
+          <li><a href="reviews.html">Отзывы</a></li>
+          <li><a href="contacts.html" aria-current="page">Контакты</a></li>
+          <li><a href="privacy.html">Политика данных</a></li>
+          <li><a href="index.html#request">Заявка</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <header class="container section">
+      <h1>Контакты</h1>
+      <p class="lead">«Карельский маршрут» находится в Санкт-Петербурге. Наши гиды работают в Сортавале и Петрозаводске. Чтобы обсудить поездку, оставьте заявку на обратный звонок.</p>
+      <a class="button" href="index.html#request">Перейти к форме заявки</a>
+    </header>
+
+    <section id="map" class="container section" aria-labelledby="map-title">
+      <h2 id="map-title">Города на карте</h2>
+      <p class="measure">Санкт-Петербург — город фирмы. Сортавала находится на северном берегу Ладоги, Петрозаводск — на западном берегу Онеги. Метки обозначают города, а не офисы, причалы или места встречи.</p>
+
+      <figure class="measure">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 285" width="100%"
+             role="img" aria-labelledby="diagram-title diagram-desc">
+          <title id="diagram-title">Схема расположения трёх городов</title>
+          <desc id="diagram-desc">Север вверху. Сортавала севернее Санкт-Петербурга; Петрозаводск восточнее Сортавалы. Масштаб условный.</desc>
+          <rect x="1" y="1" width="558" height="283" rx="12"
+                fill="var(--paper)" stroke="var(--ink)"/>
+          <g fill="var(--paper)" stroke="var(--ink)" stroke-width="2">
+            <path d="M232 82 Q269 91 250 131 Q241 153 217 186 Q190 219 168 197 Q151 176 178 141 Q195 105 232 82Z"/>
+            <path d="M459 44 Q478 45 471 77 Q468 96 448 123 Q432 146 414 128 Q403 113 424 91 Q444 66 459 44Z"/>
+          </g>
+          <g fill="var(--ink)" font-size="18">
+            <text x="184" y="163">Ладога</text>
+            <text x="471" y="113">Онега</text>
+          </g>
+          <g fill="var(--accent)">
+            <circle cx="86" cy="222" r="7"/>
+            <circle cx="223" cy="80" r="7"/>
+            <circle cx="413" cy="99" r="7"/>
+          </g>
+          <g fill="var(--ink)" font-size="22" font-weight="650">
+            <text x="24" y="256">Санкт-Петербург</text>
+            <text x="151" y="61">Сортавала</text>
+            <text x="335" y="26">Петрозаводск</text>
+          </g>
+          <path d="M413 37V86" fill="none" stroke="var(--ink)"/>
+        </svg>
+        <figcaption>Схема без масштаба. Для планирования дороги откройте город на OpenStreetMap:</figcaption>
+      </figure>
+
+      <ul>
+        <li><a href="https://www.openstreetmap.org/#map=11/59.939/30.315">Санкт-Петербург на карте</a></li>
+        <li><a href="https://www.openstreetmap.org/#map=13/61.704/30.691">Сортавала на карте</a></li>
+        <li><a href="https://www.openstreetmap.org/#map=12/61.785/34.347">Петрозаводск на карте</a></li>
+      </ul>
+      <a href="how-to-get.html">Как добраться к началу тура</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner" itemscope itemtype="https://schema.org/TravelAgency">
+      <div>
+        <p class="brand" itemprop="name">Карельский маршрут</p>
+        <address><span itemprop="address" itemscope itemtype="https://schema.org/PostalAddress"><span itemprop="addressLocality">Санкт-Петербург</span></span> · <a href="contacts.html">Контакты фирмы</a></address>
+      </div>
+      <a href="index.html#request">Связаться через форму</a>
+      <a href="privacy.html">Политика обработки данных</a>
+    </div>
+  </footer>
+</body>
+</html>
